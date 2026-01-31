@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Perpustakaan</string>
+    <string name="home">Beranda</string>
+    <string name="deskripsi_no_item">Tidak ada data Buku</string>
+    <string name="entry_buku">Tambah Buku</string>
+    <string name="judul_buku">Judul Buku*</string>
+    <string name="kode_fisik">Kode Buku*</string>
+    <string name="status_buku">Status Buku*</string>
+    <string name="kategori_buku">Kategori Buku</string>
+    <string name="detail_buku">Detail Buku</string>
+    <string name="judul1">Judul Buku :</string>
+    <string name="kode1">Kode Buku :</string>
+    <string name="status1">Status :</string>
+    <string name="kategori1">Kategori :</string>
+    <string name="edit_buku">Edit Buku</string>
+    <string name="kategori">Kategori</string>
+    <string name="entry_kategori">Tambah Kategori</string>
+    <string name="nama_kategori">Nama Kategori*</string>
+    <string name="parent_kategori">Kategori Induk</string>
+    <string name="required_field">* required fields</string>
+    <string name="btn_submit">Submit</string>
+    <string name="back">Kembali</string>
+    <string name="yes">Ya</string>
+    <string name="no">Tidak</string>
+    <string name="delete">Hapus</string>
+    <string name="update">Edit</string>
+    <string name="attention">Perhatian</string>
+    <string name="tanya">Apakah anda yakin menghapus ini?</string>
+</resources>
